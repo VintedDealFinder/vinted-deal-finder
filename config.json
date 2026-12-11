@@ -1,0 +1,40 @@
+{
+  "brands": [
+    "Nike",
+    "Ralph Lauren",
+    "Timberland",
+    "UGG",
+    "Jordan",
+    "Adidas"
+  ],
+  "categories": [
+    "Scarpe",
+    "Abbigliamento"
+  ],
+  "shoe_sizes": [
+    "42",
+    "42.5",
+    "43",
+    "43.5",
+    "44",
+    "44.5",
+    "45",
+    "45.5",
+    "46"
+  ],
+  "ugg_women_sizes": [
+    "38",
+    "39",
+    "40",
+    "41",
+    "42"
+  ],
+  "clothing_sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "max_price": null,
+  "conditions": "all"
+}
